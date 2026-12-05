@@ -111,7 +111,7 @@ export default function Home() {
           <div className="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-brand/30 via-brand-2/20 to-brand-3/20 blur-2xl" />
           <div className="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
             <Image
-              src="/pdev.JPG"
+              src="/pdev.jpg"
               alt="Perspicacious (PDEV)"
               width={900}
               height={1100}
@@ -206,39 +206,7 @@ export default function Home() {
 
       {/* REGISTER / PRICING + FORM */}
       <section id="register" className="max-w-6xl mx-auto px-5 py-16 md:py-24">
-        <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.05] to-white/[0.01] p-6 md:p-10 grid md:grid-cols-2 gap-10">
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
-              Reserve Your Seat
-            </h2>
-            <p className="mt-3 text-white/70">
-              One price. Full access. Fill the form and pay securely to lock in
-              your spot.
-            </p>
-
-            <div className="mt-6 rounded-2xl border border-white/10 bg-black/30 p-6">
-              <div className="flex items-end gap-2">
-                <span className="text-4xl font-bold">$50</span>
-                <span className="text-white/50 mb-1">USD</span>
-              </div>
-              <p className="text-sm text-white/50 mt-1">
-                One-time payment · secure checkout via Flutterwave
-              </p>
-              <ul className="mt-4 space-y-2 text-sm text-white/70">
-                {[
-                  "Full masterclass access",
-                  "Practical, actionable system",
-                  "Private community access",
-                  "Lifetime replay (if available)",
-                ].map((t) => (
-                  <li key={t} className="flex gap-2 items-center">
-                    <CheckIcon /> {t}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
+        <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.05] to-white/[0.01] p-6 md:p-10">
           <CheckoutForm />
         </div>
       </section>
@@ -246,7 +214,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="border-t border-white/10 mt-10">
         <div className="max-w-6xl mx-auto px-5 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/50">
-        <p>© 2026 PDEV · Perspicacious. All rights reserved.</p>
+          <p>© 2026 PDEV · Perspicacious. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="flex items-center gap-1.5 hover:text-white transition">
               <YouTubeIcon /> YouTube
