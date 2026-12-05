@@ -246,7 +246,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="border-t border-white/10 mt-10">
         <div className="max-w-6xl mx-auto px-5 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/50">
-          <p>© {new Date().getFullYear()} PDEV · Perspicacious. All rights reserved.</p>
+        <p>© 2026 PDEV · Perspicacious. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="flex items-center gap-1.5 hover:text-white transition">
               <YouTubeIcon /> YouTube
