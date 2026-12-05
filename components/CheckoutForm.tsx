@@ -47,7 +47,7 @@ export default function CheckoutForm() {
         customizations: {
           title: "Content Creation Masterclass with PDEV",
           description: "Masterclass seat reservation",
-          logo: "/pdev.jpg",
+          logo: "/pdev.JPG",
         },
         callback: () => {
           // success → send to thank-you page
