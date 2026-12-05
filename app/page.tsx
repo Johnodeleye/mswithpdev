@@ -110,12 +110,12 @@ export default function Home() {
         <div className="relative floaty">
           <div className="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-brand/30 via-brand-2/20 to-brand-3/20 blur-2xl" />
           <div className="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
-            <Image
+            <img
               src="/pdev.jpg"
               alt="Perspicacious (PDEV)"
               width={900}
               height={1100}
-              priority
+              
               className="w-full h-auto object-cover"
             />
           </div>
