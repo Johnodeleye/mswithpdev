@@ -36,9 +36,9 @@ export default function CheckoutForm() {
   }, []);
 
   // Determine current price
-  const currentPrice = isNigeria === true ? 200 : 99.99;
+  const currentPrice = isNigeria === true ? 25000 : 99.99;
   const currentCurrency = isNigeria === true ? "NGN" : "USD";
-  const formattedPrice = isNigeria === true ? "₦200" : "$99.99";
+  const formattedPrice = isNigeria === true ? "₦25,000" : "$99.99";
 
   function loadScript(): Promise<void> {
     return new Promise((resolve, reject) => {
@@ -73,7 +73,7 @@ export default function CheckoutForm() {
           phone_number: form.whatsapp,
         },
         customizations: {
-          title: "Content Creation Masterclass with PDEV.",
+          title: "Content Creation Masterclass with PDEV",
           description: "Masterclass seat reservation",
           logo: "/pdev.JPG",
         },
@@ -173,7 +173,7 @@ export default function CheckoutForm() {
           className="w-full rounded-xl px-6 py-3.5 font-semibold bg-gradient-to-r from-brand to-brand-2 text-white shadow-lg shadow-brand/30 hover:opacity-90 transition disabled:opacity-60"
         >
           {checkingLocation 
-            ? "Checking location..." 
+            ? "Loading..." 
             : loading 
               ? "Opening checkout…" 
               : `Pay ${formattedPrice} & Reserve`
