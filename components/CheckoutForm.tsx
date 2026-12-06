@@ -73,7 +73,7 @@ export default function CheckoutForm() {
           phone_number: form.whatsapp,
         },
         customizations: {
-          title: "Content Creation Masterclass with PDEV",
+          title: "Content Creation Masterclass with PDEV.",
           description: "Masterclass seat reservation",
           logo: "/pdev.JPG",
         },
