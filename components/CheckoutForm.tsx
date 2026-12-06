@@ -36,9 +36,9 @@ export default function CheckoutForm() {
   }, []);
 
   // Determine current price
-  const currentPrice = isNigeria === true ? 25000 : 99.99;
+  const currentPrice = isNigeria === true ? 200 : 99.99;
   const currentCurrency = isNigeria === true ? "NGN" : "USD";
-  const formattedPrice = isNigeria === true ? "₦25,000" : "$99.99";
+  const formattedPrice = isNigeria === true ? "₦200" : "$99.99";
 
   function loadScript(): Promise<void> {
     return new Promise((resolve, reject) => {
